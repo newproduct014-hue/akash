@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Submit Procurement Requirement | Project Puneet</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =================================
+         HEADER
+    ================================== -->
+
+    <header class="top-header">
+
+        <div class="brand">
+            Project Puneet
+        </div>
+
+        <a
+            href="index.html"
+            class="contact-link"
+        >
+            Home
+        </a>
+
+    </header>
+
+
+
+    <!-- =================================
+         FORM SECTION
+    ================================== -->
+
+    <main>
+
+        <section class="procurement-section">
+
+            <div class="form-container">
+
+
+                <!-- FORM HEADER -->
+
+                <div class="form-heading">
+
+                    <h1>
+                        Submit Your
+                        <span>Procurement Requirement</span>
+                    </h1>
+
+                    <p>
+                        Tell us what you need and our procurement
+                        team will help you source it.
+                    </p>
+
+                </div>
+
+
+
+                <!-- =================================
+                     PROCUREMENT FORM
+                ================================== -->
+
+                <form
+                    id="procurementForm"
+                    enctype="multipart/form-data"
+                >
+
+
+                    <!-- =================================
+                         PRODUCT INFORMATION
+                    ================================== -->
+
+                    <div class="form-section">
+
+                        <h2>
+                            Product Information
+                        </h2>
+
+
+                        <!-- PRODUCT NAME -->
+
+                        <div class="form-group">
+
+                            <label for="productName">
+                                Product Required
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="productName"
+                                name="productName"
+                                placeholder="e.g. Cotton Carry Bags"
+                                required
+                            >
+
+                        </div>
+
+
+                        <!-- PRODUCT DESCRIPTION -->
+
+                        <div class="form-group">
+
+                            <label for="productDescription">
+                                Product Description
+                            </label>
+
+                            <textarea
+                                id="productDescription"
+                                name="productDescription"
+                                rows="4"
+                                placeholder="Describe the product you are looking for..."
+                            ></textarea>
+
+                        </div>
+
+
+                        <!-- PRODUCT IMAGE -->
+
+                        <div class="form-group">
+
+                            <label for="productImage">
+                                Product / Reference Picture
+                            </label>
+
+                            <div class="file-upload">
+
+                                <input
+                                    type="file"
+                                    id="productImage"
+                                    name="productImage"
+                                    accept="image/*"
+                                    multiple
+                                >
+
+                                <div class="upload-text">
+
+                                    <strong>
+                                        Upload product pictures
+                                    </strong>
+
+                                    <small>
+                                        You can upload multiple images
+                                    </small>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         QUANTITY & MEASUREMENT
+                    ================================== -->
+
+                    <div class="form-section">
+
+                        <h2>
+                            Quantity & Measurements
+                        </h2>
+
+
+                        <!-- QUANTITY -->
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="quantity">
+                                    Quantity Required
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="number"
+                                    id="quantity"
+                                    name="quantity"
+                                    min="1"
+                                    placeholder="e.g. 1000"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="quantityUnit">
+                                    Unit
+                                </label>
+
+                                <select
+                                    id="quantityUnit"
+                                    name="quantityUnit"
+                                >
+
+                                    <option value="pieces">
+                                        Pieces
+                                    </option>
+
+                                    <option value="kg">
+                                        KG
+                                    </option>
+
+                                    <option value="grams">
+                                        Grams
+                                    </option>
+
+                                    <option value="litres">
+                                        Litres
+                                    </option>
+
+                                    <option value="meters">
+                                        Meters
+                                    </option>
+
+                                    <option value="boxes">
+                                        Boxes
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- MEASUREMENTS -->
+
+                        <div class="form-group">
+
+                            <label>
+                                Product Measurements
+                            </label>
+
+                            <div class="measurement-grid">
+
+
+                                <div>
+
+                                    <label
+                                        for="length"
+                                        class="small-label"
+                                    >
+                                        Length
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        id="length"
+                                        name="length"
+                                        placeholder="Length"
+                                        step="any"
+                                    >
+
+                                </div>
+
+
+                                <div>
+
+                                    <label
+                                        for="width"
+                                        class="small-label"
+                                    >
+                                        Width
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        id="width"
+                                        name="width"
+                                        placeholder="Width"
+                                        step="any"
+                                    >
+
+                                </div>
+
+
+                                <div>
+
+                                    <label
+                                        for="height"
+                                        class="small-label"
+                                    >
+                                        Height
+                                    </label>
+
+                                    <input
+                                        type="number"
+                                        id="height"
+                                        name="height"
+                                        placeholder="Height"
+                                        step="any"
+                                    >
+
+                                </div>
+
+
+                                <div>
+
+                                    <label
+                                        for="measurementUnit"
+                                        class="small-label"
+                                    >
+                                        Unit
+                                    </label>
+
+                                    <select
+                                        id="measurementUnit"
+                                        name="measurementUnit"
+                                    >
+
+                                        <option value="mm">
+                                            mm
+                                        </option>
+
+                                        <option value="cm">
+                                            cm
+                                        </option>
+
+                                        <option value="inch">
+                                            Inch
+                                        </option>
+
+                                        <option value="ft">
+                                            Feet
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- MATERIAL -->
+
+                        <div class="form-group">
+
+                            <label for="material">
+                                Material / Specification
+                            </label>
+
+                            <input
+                                type="text"
+                                id="material"
+                                name="material"
+                                placeholder="e.g. 100% Cotton, 300 GSM"
+                            >
+
+                        </div>
+
+
+
+                        <!-- COLOR -->
+
+                        <div class="form-group">
+
+                            <label for="color">
+                                Preferred Colour
+                            </label>
+
+                            <input
+                                type="text"
+                                id="color"
+                                name="color"
+                                placeholder="e.g. White, Black, Natural"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         DELIVERY INFORMATION
+                    ================================== -->
+
+                    <div class="form-section">
+
+                        <h2>
+                            Delivery Requirements
+                        </h2>
+
+
+                        <div class="form-group">
+
+                            <label for="deliveryLocation">
+                                Delivery Location
+                                <span>*</span>
+                            </label>
+
+                            <input
+                                type="text"
+                                id="deliveryLocation"
+                                name="deliveryLocation"
+                                placeholder="City, State"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="deliveryDate">
+                                Required Delivery Date
+                            </label>
+
+                            <input
+                                type="date"
+                                id="deliveryDate"
+                                name="deliveryDate"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         CLIENT INFORMATION
+                    ================================== -->
+
+                    <div class="form-section">
+
+                        <h2>
+                            Your Information
+                        </h2>
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="clientName">
+                                    Your Name
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="clientName"
+                                    name="clientName"
+                                    placeholder="Your full name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="companyName">
+                                    Company Name
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="companyName"
+                                    name="companyName"
+                                    placeholder="Company name"
+                                >
+
+                            </div>
+
+                        </div>
+
+
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="phone">
+                                    Mobile Number
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="+91 XXXXX XXXXX"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="email">
+                                    Email Address
+                                    <span>*</span>
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="you@company.com"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+
+                        <!-- ADDITIONAL REQUIREMENT -->
+
+                        <div class="form-group">
+
+                            <label for="additionalRequirements">
+                                Additional Requirements
+                            </label>
+
+                            <textarea
+                                id="additionalRequirements"
+                                name="additionalRequirements"
+                                rows="5"
+                                placeholder="Anything else the supplier should know..."
+                            ></textarea>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- =================================
+                         SUBMIT
+                    ================================== -->
+
+                    <div class="form-submit">
+
+                        <button
+                            type="submit"
+                            class="submit-form-button"
+                        >
+                            Submit Procurement Requirement
+                            <span>→</span>
+                        </button>
+
+                        <p>
+                            Your information will be shared
+                            only for procurement purposes.
+                        </p>
+
+                    </div>
+
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script>
+
+    const form =
+        document.getElementById("procurementForm");
+
+
+    form.addEventListener("submit", function(event) {
+
+        // Stop the page from refreshing
+        event.preventDefault();
+
+
+        // ========================================
+        // GET FORM DATA
+        // ========================================
+
+        const formData =
+            new FormData(form);
+
+
+        // ========================================
+        // GET PRODUCT INFORMATION
+        // ========================================
+
+        const productName =
+            formData.get("productName");
+
+        const productDescription =
+            formData.get("productDescription");
+
+        const quantity =
+            formData.get("quantity");
+
+        const quantityUnit =
+            formData.get("quantityUnit");
+
+
+        // ========================================
+        // GET MEASUREMENTS
+        // ========================================
+
+        const length =
+            formData.get("length");
+
+        const width =
+            formData.get("width");
+
+        const height =
+            formData.get("height");
+
+        const measurementUnit =
+            formData.get("measurementUnit");
+
+
+        // ========================================
+        // GET SPECIFICATIONS
+        // ========================================
+
+        const material =
+            formData.get("material");
+
+        const color =
+            formData.get("color");
+
+
+        // ========================================
+        // GET DELIVERY INFORMATION
+        // ========================================
+
+        const deliveryLocation =
+            formData.get("deliveryLocation");
+
+        const deliveryDate =
+            formData.get("deliveryDate");
+
+
+        // ========================================
+        // GET CLIENT INFORMATION
+        // ========================================
+
+        const clientName =
+            formData.get("clientName");
+
+        const companyName =
+            formData.get("companyName");
+
+        const phone =
+            formData.get("phone");
+
+        const email =
+            formData.get("email");
+
+        const additionalRequirements =
+            formData.get("additionalRequirements");
+
+
+        // ========================================
+        // GET UPLOADED IMAGES
+        // ========================================
+
+        const imageInput =
+            document.getElementById("productImage");
+
+        const uploadedFiles =
+            imageInput.files;
+
+
+        console.log("Product:", productName);
+
+        console.log("Description:", productDescription);
+
+        console.log("Quantity:", quantity, quantityUnit);
+
+        console.log(
+            "Measurements:",
+            length,
+            width,
+            height,
+            measurementUnit
+        );
+
+        console.log("Material:", material);
+
+        console.log("Color:", color);
+
+        console.log(
+            "Delivery:",
+            deliveryLocation,
+            deliveryDate
+        );
+
+        console.log("Client:", clientName);
+
+        console.log("Company:", companyName);
+
+        console.log("Phone:", phone);
+
+        console.log("Email:", email);
+
+        console.log(
+            "Additional Requirements:",
+            additionalRequirements
+        );
+
+
+        // ========================================
+        // CHECK UPLOADED IMAGES
+        // ========================================
+
+        console.log(
+            "Number of images:",
+            uploadedFiles.length
+        );
+
+
+        for (
+            let i = 0;
+            i < uploadedFiles.length;
+            i++
+        ) {
+
+            console.log(
+                "Image " + (i + 1) + ":",
+                uploadedFiles[i].name
+            );
+
+        }
+
+
+        // ========================================
+        // TEMPORARY SUCCESS MESSAGE
+        // ========================================
+
+        alert(
+            "Your procurement requirement has been captured successfully!"
+        );
+
+
+        // ========================================
+        // SHOW DATA IN CONSOLE
+        // ========================================
+
+        console.log(
+            "Complete Procurement Requirement:",
+            Object.fromEntries(formData)
+        );
+
+    });
+
+</script>
+
+
+</body>
+
+</html>

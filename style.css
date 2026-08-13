@@ -1,0 +1,1386 @@
+/* =====================================================
+   PROJECT PUNEET
+   MAIN WEBSITE STYLES
+===================================================== */
+
+
+/* =====================================================
+   RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    width: 100%;
+    min-height: 100vh;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    background: #ffffff;
+
+    color: #17212B;
+
+    overflow-x: hidden;
+}
+
+
+
+/* =====================================================
+   COLOR SYSTEM
+===================================================== */
+
+:root {
+
+    --blue: #2A8ADE;
+
+    --dark-blue: #176FB5;
+
+    --blue-hover: #2ebf17af;
+
+    --light-blue: #EAF5FD;
+
+    --white: #FFFFFF;
+
+    --dark-text: #17212B;
+
+    --gray-text: #66727D;
+
+}
+
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.top-header {
+
+    width: 100%;
+
+    min-height: 100px;
+
+    padding: 14px 42px;
+
+    background: var(--blue);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 35px;
+
+    position: relative;
+
+    z-index: 100;
+}
+
+
+
+/* =====================================================
+   PROJECT PUNEET
+===================================================== */
+
+.brand {
+
+    flex: 0 0 auto;
+
+    color: var(--white);
+
+    font-size: 21px;
+
+    font-weight: 700;
+
+    letter-spacing: -0.5px;
+
+    white-space: nowrap;
+}
+
+
+
+/* =====================================================
+   SEARCH WRAPPER
+===================================================== */
+
+.search-wrapper {
+
+    flex: 1;
+
+    width: 100%;
+
+    max-width: 900px;
+
+    height: 76px;
+
+    display: flex;
+
+    align-items: center;
+
+    background: var(--white);
+
+    border-radius: 50px;
+
+    padding: 7px 8px 7px 27px;
+
+    border: 2px solid rgba(255,255,255,0.95);
+
+    box-shadow:
+
+        0 18px 45px rgba(0,0,0,0.20),
+
+        0 6px 15px rgba(0,0,0,0.10);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+
+/* SEARCH HOVER */
+
+.search-wrapper:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+
+        0 22px 50px rgba(0,0,0,0.23),
+
+        0 8px 20px rgba(0,0,0,0.12);
+}
+
+
+
+/* SEARCH FOCUS */
+
+.search-wrapper:focus-within {
+
+    transform: translateY(-2px);
+
+    box-shadow:
+
+        0 24px 55px rgba(0,0,0,0.25),
+
+        0 0 0 5px rgba(255,255,255,0.22);
+}
+
+
+
+/* =====================================================
+   SEARCH ICON
+===================================================== */
+
+.search-icon {
+
+    width: 42px;
+
+    min-width: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: var(--blue);
+
+    font-size: 23px;
+}
+
+
+
+/* =====================================================
+   SEARCH INPUT
+===================================================== */
+
+.search-wrapper input {
+
+    flex: 1;
+
+    width: 100%;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: var(--dark-text);
+
+    font-size: 17px;
+
+    font-weight: 400;
+
+    padding: 0 12px;
+}
+
+
+.search-wrapper input::placeholder {
+
+    color: #7B8791;
+
+    opacity: 1;
+}
+
+
+
+/* =====================================================
+   SEARCH BUTTON
+===================================================== */
+
+.search-wrapper button {
+
+    height: 60px;
+
+    padding: 0 35px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: var(--dark-blue);
+
+    color: var(--white);
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.search-wrapper button:hover {
+
+    background: var(--blue-hover);
+
+    transform: scale(1.03);
+}
+
+
+.search-wrapper button:active {
+
+    transform: scale(0.98);
+}
+
+
+
+/* =====================================================
+   CONTACT
+===================================================== */
+
+.contact-link {
+
+    flex: 0 0 auto;
+
+    color: var(--white);
+
+    text-decoration: none;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    padding: 11px 18px;
+
+    border-radius: 30px;
+
+    white-space: nowrap;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+
+.contact-link:hover {
+
+    background: rgba(255,255,255,0.16);
+
+    transform: translateY(-1px);
+}
+
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.hero {
+
+    width: 100%;
+
+    min-height: 570px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 25px;
+
+    background:
+
+        linear-gradient(
+            180deg,
+            var(--blue) 0%,
+            var(--blue) 35%,
+            var(--light-blue) 100%
+        );
+}
+
+
+
+/* =====================================================
+   HERO CONTENT
+===================================================== */
+
+.hero-content {
+
+    width: 100%;
+
+    max-width: 950px;
+
+    margin: 0 auto;
+}
+
+
+
+/* =====================================================
+   HERO HEADING
+===================================================== */
+
+.hero h1 {
+
+    margin-bottom: 28px;
+
+    color: var(--white);
+
+    font-size: clamp(
+        48px,
+        6vw,
+        78px
+    );
+
+    line-height: 1.02;
+
+    letter-spacing: -3.5px;
+
+    font-weight: 700;
+}
+
+
+
+/* =====================================================
+   HERO DESCRIPTION
+===================================================== */
+
+.hero p {
+
+    max-width: 680px;
+
+    margin: 0 auto 38px;
+
+    color: rgba(255,255,255,0.94);
+
+    font-size: 19px;
+
+    line-height: 1.6;
+}
+
+
+
+/* =====================================================
+   SUBMIT REQUIREMENT BUTTON
+===================================================== */
+
+.requirement-button {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 17px 30px;
+
+    border-radius: 50px;
+
+    background: var(--white);
+
+    color: var(--dark-blue);
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    box-shadow:
+
+        0 12px 28px rgba(0,0,0,0.14);
+
+    transition:
+
+        transform 0.25s ease,
+
+        box-shadow 0.25s ease;
+}
+
+
+.requirement-button span {
+
+    font-size: 21px;
+
+    line-height: 0;
+}
+
+
+.requirement-button:hover {
+
+    transform: translateY(-3px);
+
+    box-shadow:
+
+        0 17px 35px rgba(94, 159, 245, 0.2);
+}
+
+
+
+/* =====================================================
+   FUTURE SPACE
+===================================================== */
+
+.future-space {
+
+    width: 100%;
+
+    min-height: 550px;
+
+    background: var(--white);
+}
+
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+footer {
+
+    width: 100%;
+
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background: var(--white);
+
+    border-top: 1px solid #E5E5E5;
+
+    color: #7B8791;
+
+    font-size: 13px;
+}
+
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .top-header {
+
+        padding-left: 28px;
+
+        padding-right: 28px;
+
+        gap: 22px;
+    }
+
+
+    .search-wrapper {
+
+        max-width: 700px;
+    }
+
+
+    .search-wrapper button {
+
+        padding-left: 27px;
+
+        padding-right: 27px;
+    }
+
+}
+
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .top-header {
+
+        display: grid;
+
+        grid-template-columns: 1fr auto;
+
+        grid-template-rows: auto auto;
+
+        gap: 15px;
+
+        padding: 15px 18px;
+    }
+
+
+
+    /* PROJECT PUNEET */
+
+    .brand {
+
+        font-size: 18px;
+    }
+
+
+
+    /* CONTACT */
+
+    .contact-link {
+
+        font-size: 14px;
+
+        padding: 8px 12px;
+    }
+
+
+
+    /* SEARCH */
+
+    .search-wrapper {
+
+        grid-column: 1 / -1;
+
+        grid-row: 2;
+
+        width: 100%;
+
+        max-width: none;
+
+        height: 64px;
+
+        padding-left: 16px;
+
+        padding-right: 6px;
+    }
+
+
+
+    /* SEARCH ICON */
+
+    .search-icon {
+
+        width: 35px;
+
+        min-width: 35px;
+
+        font-size: 20px;
+    }
+
+
+
+    /* SEARCH INPUT */
+
+    .search-wrapper input {
+
+        font-size: 14px;
+
+        padding-left: 7px;
+
+        padding-right: 5px;
+    }
+
+
+
+    /* SEARCH BUTTON */
+
+    .search-wrapper button {
+
+        height: 52px;
+
+        padding: 0 18px;
+
+        font-size: 13px;
+    }
+
+
+
+    /* HERO */
+
+    .hero {
+
+        min-height: 520px;
+
+        padding:
+
+            70px 18px;
+    }
+
+
+
+    /* HEADING */
+
+    .hero h1 {
+
+        font-size: 43px;
+
+        line-height: 1.04;
+
+        letter-spacing: -2px;
+
+        margin-bottom: 22px;
+    }
+
+
+
+    /* DESCRIPTION */
+
+    .hero p {
+
+        font-size: 16px;
+
+        line-height: 1.5;
+
+        margin-bottom: 30px;
+    }
+
+
+
+    /* BUTTON */
+
+    .requirement-button {
+
+        padding: 15px 23px;
+
+        font-size: 14px;
+    }
+
+
+
+    /* FUTURE SPACE */
+
+    .future-space {
+
+        min-height: 350px;
+    }
+
+}
+
+
+
+/* =====================================================
+   SMALL PHONES
+===================================================== */
+
+@media (max-width: 400px) {
+
+    .brand {
+
+        font-size: 16px;
+    }
+
+
+    .contact-link {
+
+        font-size: 13px;
+    }
+
+
+    .search-wrapper input {
+
+        font-size: 13px;
+    }
+
+
+    .search-wrapper button {
+
+        padding: 0 14px;
+
+        font-size: 12px;
+    }
+
+
+    .hero h1 {
+
+        font-size: 38px;
+    }
+
+}/* =========================================
+   SEARCH RESULTS SECTION
+========================================= */
+
+.search-results-section {
+    display: none;
+    width: 100%;
+    padding: 80px 30px;
+    background: #f7fbff;
+}
+
+.results-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.results-container h2 {
+    font-size: 38px;
+    color: #17212B;
+    margin-bottom: 10px;
+}
+
+.results-container > p {
+    color: #66727D;
+    font-size: 16px;
+    margin-bottom: 45px;
+}
+
+
+/* =========================================
+   PRODUCT GRID
+========================================= */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    text-align: left;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+========================================= */
+
+.product-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+
+    border: 1px solid #e5edf4;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.07);
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+========================================= */
+
+.product-image {
+    width: 100%;
+    height: 210px;
+
+    object-fit: cover;
+
+    display: block;
+}
+
+
+/* =========================================
+   PRODUCT CONTENT
+========================================= */
+
+.product-content {
+    padding: 22px;
+}
+
+.product-category {
+    display: inline-block;
+
+    padding: 6px 12px;
+
+    border-radius: 20px;
+
+    background: #EAF5FD;
+
+    color: #176FB5;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    margin-bottom: 12px;
+}
+
+.product-content h3 {
+    font-size: 21px;
+
+    color: #17212B;
+
+    margin-bottom: 12px;
+}
+
+.product-content p {
+    color: #66727D;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+
+    margin-bottom: 10px;
+}
+
+.product-content .supplier {
+    color: #333333;
+}
+
+
+/* =========================================
+   PRODUCT DETAILS
+========================================= */
+
+.product-details {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 7px;
+
+    margin: 18px 0;
+
+    padding: 14px 0;
+
+    border-top: 1px solid #eeeeee;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #66727D;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   VIEW SUPPLIER BUTTON
+========================================= */
+
+.supplier-button {
+    width: 100%;
+
+    height: 45px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background: #22A447;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.supplier-button:hover {
+    background: #178637;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .search-results-section {
+        padding: 60px 18px;
+    }
+
+    .results-container h2 {
+        font-size: 30px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 200px;
+    }
+
+}
+/* =========================================
+   PROCUREMENT FORM PAGE
+========================================= */
+
+.procurement-section {
+    min-height: 100vh;
+    padding: 70px 25px;
+    background: #f7fbff;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   FORM HEADING
+========================================= */
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.form-heading h1 {
+    margin: 0 0 15px;
+    font-size: 42px;
+    line-height: 1.15;
+    color: #17212B;
+}
+
+.form-heading h1 span {
+    color: #176FB5;
+}
+
+.form-heading p {
+    margin: 0 auto;
+    max-width: 650px;
+    color: #66727D;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   FORM CARD
+========================================= */
+
+#procurementForm {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 24px;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.08);
+
+    border: 1px solid #e7eef4;
+}
+
+
+/* =========================================
+   FORM SECTIONS
+========================================= */
+
+.form-section {
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid #e5edf3;
+}
+
+.form-section:last-of-type {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.form-section h2 {
+    margin: 0 0 25px;
+
+    font-size: 22px;
+    color: #17212B;
+}
+
+
+/* =========================================
+   FORM ROW
+========================================= */
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* =========================================
+   FORM GROUP
+========================================= */
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group:last-child {
+    margin-bottom: 0;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #17212B;
+}
+
+.form-group label span {
+    color: #22A447;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 14px 16px;
+
+    border: 1px solid #d9e3eb;
+
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    color: #17212B;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.form-group input,
+.form-group select {
+    height: 50px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #9aa6b1;
+}
+
+
+/* =========================================
+   INPUT FOCUS
+========================================= */
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #22A447;
+
+    box-shadow:
+        0 0 0 3px rgba(34, 164, 71, 0.10);
+}
+
+
+/* =========================================
+   PRODUCT IMAGE UPLOAD
+========================================= */
+
+.file-upload {
+    position: relative;
+
+    min-height: 120px;
+
+    border: 2px dashed #cbd9e4;
+
+    border-radius: 15px;
+
+    background: #f9fcfe;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    text-align: center;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.file-upload:hover {
+    border-color: #22A447;
+    background: #f4fbf6;
+}
+
+.file-upload input[type="file"] {
+    position: absolute;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    opacity: 0;
+
+    cursor: pointer;
+}
+
+.upload-text {
+    pointer-events: none;
+}
+
+.upload-text strong {
+    display: block;
+
+    color: #176FB5;
+
+    font-size: 15px;
+
+    margin-bottom: 6px;
+}
+
+.upload-text small {
+    color: #66727D;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   MEASUREMENTS
+========================================= */
+
+.measurement-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr 1fr 0.8fr;
+
+    gap: 12px;
+}
+
+.small-label {
+    font-size: 12px !important;
+    font-weight: 600 !important;
+    color: #66727D !important;
+}
+
+
+/* =========================================
+   SUBMIT AREA
+========================================= */
+
+.form-submit {
+    text-align: center;
+
+    padding-top: 10px;
+}
+
+.submit-form-button {
+
+    border: none;
+
+    min-height: 55px;
+
+    padding: 0 30px;
+
+    border-radius: 30px;
+
+    background: #22A447;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 25px rgba(34, 164, 71, 0.20);
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.submit-form-button:hover {
+
+    background: #178637;
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 14px 30px rgba(34, 164, 71, 0.25);
+}
+
+.submit-form-button span {
+    margin-left: 8px;
+}
+
+.form-submit p {
+
+    margin: 14px 0 0;
+
+    color: #8a969f;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 700px) {
+
+    .procurement-section {
+        padding: 45px 15px;
+    }
+
+    .form-heading {
+        margin-bottom: 30px;
+    }
+
+    .form-heading h1 {
+        font-size: 32px;
+    }
+
+    #procurementForm {
+        padding: 25px 20px;
+        border-radius: 18px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .measurement-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .submit-form-button {
+        width: 100%;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+    .form-heading h1 {
+        font-size: 28px;
+    }
+
+    #procurementForm {
+        padding: 22px 16px;
+    }
+
+    .measurement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-section h2 {
+        font-size: 20px;
+    }
+}
+#searchInput {
+    color: #222222;
+    font-size: 18px;
+}
+
+#searchInput::placeholder {
+    color: #777777;
+    opacity: 1;
+}
